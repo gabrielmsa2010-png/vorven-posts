@@ -35,7 +35,11 @@ def chamar(metodo, caminho, **params):
     except urllib.error.HTTPError as e:
         corpo = e.read().decode(errors="replace")
         try:
-            msg = json.loads(corpo)["error"].get("message", corpo)
+            err = json.loads(corpo)["error"]
+            msg = err.get("message", corpo)
+            extras = {k: err[k] for k in ("type", "code", "error_subcode", "error_user_title", "error_user_msg") if k in err}
+            if extras:
+                msg += f" {extras}"
         except Exception:
             msg = corpo
         raise RuntimeError(f"API {e.code}: {msg}") from None
