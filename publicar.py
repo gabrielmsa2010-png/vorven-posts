@@ -93,6 +93,16 @@ def main():
             return
         eu = chamar("GET", CONTA, fields="username" if VIA_FACEBOOK else "user_id,username,account_type")
         print(f"Conectado como @{eu.get('username')} via {'Facebook' if VIA_FACEBOOK else 'Instagram'}")
+        if VIA_FACEBOOK:
+            info = chamar("GET", "debug_token", input_token=os.environ["IG_TOKEN"]).get("data", {})
+            exp = info.get("expires_at") or info.get("data_access_expires_at")
+            if exp:
+                quando = datetime.datetime.fromtimestamp(exp, BRT)
+                print(f"A chave vence em {quando:%d/%m/%Y %H:%M} (horário de Brasília)")
+            else:
+                print("A chave não tem data de vencimento informada")
+            perms = ", ".join(sorted(info.get("scopes", [])))
+            print(f"Permissões: {perms}")
         return
     if args[:1] == ["--lista"]:
         for i in agenda:
