@@ -7,6 +7,6 @@
  "story-seg-1600": {
   "ok": false,
   "erro": "API 400: API access blocked.",
-  "tentativas": 1
+  "tentativas": 2
  }
 }
