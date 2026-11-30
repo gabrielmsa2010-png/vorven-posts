@@ -1,0 +1,43 @@
+name: Postar no Instagram
+
+on:
+  schedule:
+    - cron: "2,17,32,47 * * * *"   # a cada 15 min (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Publicar agora um item específico (id da agenda). Vazio = só o que estiver no horário."
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar
+  cancel-in-progress: false
+
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publicar o que está no horário
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          MIDIA_URL: ${{ vars.MIDIA_URL }}
+        run: |
+          if [ -n "${{ github.event.inputs.id }}" ]; then
+            python publicar.py --agora "${{ github.event.inputs.id }}"
+          else
+            python publicar.py
+          fi
+      - name: Guardar o registro do que foi publicado
+        if: always()
+        run: |
+          git config user.name "vorven-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publicados.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "registro de publicações" && git push)
