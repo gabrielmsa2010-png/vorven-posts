@@ -11,8 +11,14 @@ Uso local:
 """
 import datetime, json, os, pathlib, sys, time, urllib.error, urllib.parse, urllib.request
 
-API = "https://graph.instagram.com/v21.0"
 AQUI = pathlib.Path(__file__).resolve().parent
+# Funciona com os dois tipos de chave da Meta:
+#  - login do Instagram (chave começa com "IG"): graph.instagram.com, conta = "me"
+#  - login do Facebook (chave começa com "EAA"): graph.facebook.com, conta = IG_USER_ID (id da conta profissional)
+_TOKEN = os.environ.get("IG_TOKEN", "")
+VIA_FACEBOOK = _TOKEN.startswith("EAA")
+API = "https://graph.facebook.com/v21.0" if VIA_FACEBOOK else "https://graph.instagram.com/v21.0"
+CONTA = os.environ.get("IG_USER_ID") or "me"
 BRT = datetime.timezone(datetime.timedelta(hours=-3))
 JANELA_H = 6  # não publica itens atrasados mais de 6 h (evita postar coisa velha de uma vez)
 
@@ -51,21 +57,21 @@ def publicar(item):
     base = os.environ["MIDIA_URL"].rstrip("/")
     url = lambda rel: f"{base}/{rel}"
     if item["tipo"] == "reels":
-        c = chamar("POST", "me/media", media_type="REELS", video_url=url(item["video"]),
+        c = chamar("POST", f"{CONTA}/media", media_type="REELS", video_url=url(item["video"]),
                    cover_url=url(item["capa"]), caption=item["legenda"], share_to_feed="true")["id"]
         esperar_pronto(c)
     elif item["tipo"] == "carrossel":
-        filhos = [chamar("POST", "me/media", image_url=url(img), is_carousel_item="true")["id"] for img in item["imagens"]]
+        filhos = [chamar("POST", f"{CONTA}/media", image_url=url(img), is_carousel_item="true")["id"] for img in item["imagens"]]
         for f in filhos:
             esperar_pronto(f, 120)
-        c = chamar("POST", "me/media", media_type="CAROUSEL", children=",".join(filhos), caption=item["legenda"])["id"]
+        c = chamar("POST", f"{CONTA}/media", media_type="CAROUSEL", children=",".join(filhos), caption=item["legenda"])["id"]
         esperar_pronto(c, 120)
     elif item["tipo"] == "story":
-        c = chamar("POST", "me/media", media_type="STORIES", image_url=url(item["imagem"]))["id"]
+        c = chamar("POST", f"{CONTA}/media", media_type="STORIES", image_url=url(item["imagem"]))["id"]
         esperar_pronto(c, 120)
     else:
         raise RuntimeError(f"tipo desconhecido: {item['tipo']}")
-    return chamar("POST", "me/media_publish", creation_id=c)["id"]
+    return chamar("POST", f"{CONTA}/media_publish", creation_id=c)["id"]
 
 
 def main():
@@ -76,8 +82,17 @@ def main():
     args = sys.argv[1:]
 
     if args[:1] == ["--teste"]:
-        eu = chamar("GET", "me", fields="user_id,username,account_type")
-        print(f"Conectado como @{eu.get('username')} ({eu.get('account_type')}), id {eu.get('user_id')}")
+        if VIA_FACEBOOK and CONTA == "me":
+            # chave do Facebook sem id: lista as contas do Instagram ligadas às Páginas, para achar o IG_USER_ID
+            pags = chamar("GET", "me/accounts", fields="name,instagram_business_account{id,username}").get("data", [])
+            for p in pags:
+                ig = p.get("instagram_business_account")
+                print(f"Página {p['name']}: " + (f"Instagram @{ig['username']} → IG_USER_ID = {ig['id']}" if ig else "sem Instagram ligado"))
+            if not pags:
+                print("Nenhuma Página do Facebook encontrada nesta chave.")
+            return
+        eu = chamar("GET", CONTA, fields="username" if VIA_FACEBOOK else "user_id,username,account_type")
+        print(f"Conectado como @{eu.get('username')} via {'Facebook' if VIA_FACEBOOK else 'Instagram'}")
         return
     if args[:1] == ["--lista"]:
         for i in agenda:

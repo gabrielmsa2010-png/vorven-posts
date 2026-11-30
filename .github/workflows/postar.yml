@@ -27,6 +27,7 @@ jobs:
       - name: Publicar o que está no horário
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
           MIDIA_URL: ${{ vars.MIDIA_URL }}
         run: |
           if [ "${{ github.event.inputs.id }}" = "teste" ]; then
