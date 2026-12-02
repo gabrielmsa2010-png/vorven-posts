@@ -1,8 +1,8 @@
 # Métricas @vorven.digital
 
-Atualizado em 2026-12-02 14:30 · **3 seguidores**
+Atualizado em 2026-12-02 17:30 · **4 seguidores**
 
-Seguidores por dia: 01/12: 3 · 02/12: 3
+Seguidores por dia: 01/12: 3 · 02/12: 4
 
 | Post | Formato | Views | Alcance | Curt. | Coment. | Compart. | Salv. | Tempo médio |
 |---|---|---|---|---|---|---|---|---|
@@ -10,4 +10,4 @@ Seguidores por dia: 01/12: 3 · 02/12: 3
 | [“Me chama no direct” está fazendo você perder clientes](https://www.instagram.com/p/DgYbco_I4MT/) | Carrossel | 3 | 1 | 0 | 0 | 0 | 0 | – |
 | [O cliente decide em 5 segundos se confia em você](https://www.instagram.com/p/DgZ0tkxjroT/) | Carrossel | 9 | 1 | 0 | 0 | 0 | 0 | – |
 | [3 perguntas que todo cliente faz antes de comprar](https://www.instagram.com/reel/DgbANoLAtqI/) | Reels | 3 | 1 | 0 | 0 | 0 | 0 | 8.2 s |
-| [Passo a passo: coloque sua empresa no Google Maps](https://www.instagram.com/p/DgcZgtAjIAv/) | Carrossel | 0 | 0 | 0 | 0 | 0 | 0 | – |
+| [Passo a passo: coloque sua empresa no Google Maps](https://www.instagram.com/p/DgcZgtAjIAv/) | Carrossel | 4 | 1 | 0 | 0 | 0 | 0 | – |
