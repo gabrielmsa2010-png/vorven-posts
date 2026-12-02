@@ -109,6 +109,70 @@
      "teste": false
     }
    }
+  },
+  {
+   "em": "2026-12-02T02:30-03:00",
+   "seguidores": 3,
+   "posts": {
+    "01-seg-08h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DgXTL2mtf_p/",
+     "formato": "REELS",
+     "views": 8,
+     "reach": 5,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 3326,
+     "titulo": "O erro no WhatsApp que faz você perder vendas",
+     "publicado": "2026-11-30T08:30-03:00",
+     "teste": false
+    },
+    "02-seg-19h-carrossel": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/p/DgYbco_I4MT/",
+     "formato": "FEED",
+     "views": 3,
+     "reach": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "titulo": "“Me chama no direct” está fazendo você perder clientes",
+     "publicado": "2026-11-30T19:01-03:00",
+     "teste": false
+    },
+    "03-ter-08h-carrossel": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/p/DgZ0tkxjroT/",
+     "formato": "FEED",
+     "views": 9,
+     "reach": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "titulo": "O cliente decide em 5 segundos se confia em você",
+     "publicado": "2026-12-01T08:01-03:00",
+     "teste": false
+    },
+    "04-ter-19h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DgbANoLAtqI/",
+     "formato": "REELS",
+     "views": 3,
+     "reach": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 8185,
+     "titulo": "3 perguntas que todo cliente faz antes de comprar",
+     "publicado": "2026-12-01T19:01-03:00",
+     "teste": false
+    }
+   }
   }
  ]
 }
