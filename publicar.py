@@ -61,8 +61,18 @@ def publicar(item):
     base = os.environ["MIDIA_URL"].rstrip("/")
     url = lambda rel: f"{base}/{rel}"
     if item["tipo"] == "reels":
-        c = chamar("POST", f"{CONTA}/media", media_type="REELS", video_url=url(item["video"]),
-                   cover_url=url(item["capa"]), caption=item["legenda"], share_to_feed="true")["id"]
+        base_reels = dict(media_type="REELS", video_url=url(item["video"]), cover_url=url(item["capa"]), caption=item["legenda"])
+        c = None
+        if item.get("teste"):
+            # Reels de teste: aparece primeiro só para quem NÃO segue a conta; vai para os seguidores sozinho se for bem
+            try:
+                c = chamar("POST", f"{CONTA}/media", **base_reels,
+                           trial_params=json.dumps({"graduation_strategy": "SS_PERFORMANCE"}))["id"]
+                item["_teste_ok"] = True
+            except RuntimeError as e:
+                print(f"  ! Reels de teste recusado ({e}); publicando como Reels normal")
+        if c is None:
+            c = chamar("POST", f"{CONTA}/media", **base_reels, share_to_feed="true")["id"]
         esperar_pronto(c)
     elif item["tipo"] == "carrossel":
         filhos = [chamar("POST", f"{CONTA}/media", image_url=url(img), is_carousel_item="true")["id"] for img in item["imagens"]]
@@ -133,6 +143,8 @@ def main():
         try:
             mid = publicar(item)
             reg[item["id"]] = {"ok": True, "media_id": mid, "em": datetime.datetime.now(BRT).isoformat(timespec="minutes")}
+            if item.get("_teste_ok"):
+                reg[item["id"]]["teste"] = True
             print(f"  ✓ publicado (media {mid})")
         except Exception as e:
             falhou = True
