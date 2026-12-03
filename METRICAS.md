@@ -1,6 +1,6 @@
 # Métricas @vorven.digital
 
-Atualizado em 2026-12-03 11:30 · **4 seguidores**
+Atualizado em 2026-12-03 14:30 · **4 seguidores**
 
 Seguidores por dia: 01/12: 3 · 02/12: 4 · 03/12: 4
 
