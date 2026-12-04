@@ -1617,6 +1617,114 @@
      "teste": false
     }
    }
+  },
+  {
+   "em": "2026-12-04T05:30-03:00",
+   "seguidores": 4,
+   "posts": {
+    "01-seg-08h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DgXTL2mtf_p/",
+     "formato": "REELS",
+     "views": 8,
+     "reach": 5,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 3171,
+     "titulo": "O erro no WhatsApp que faz você perder vendas",
+     "publicado": "2026-11-30T08:30-03:00",
+     "teste": false
+    },
+    "02-seg-19h-carrossel": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/p/DgYbco_I4MT/",
+     "formato": "FEED",
+     "views": 3,
+     "reach": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "titulo": "“Me chama no direct” está fazendo você perder clientes",
+     "publicado": "2026-11-30T19:01-03:00",
+     "teste": false
+    },
+    "03-ter-08h-carrossel": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/p/DgZ0tkxjroT/",
+     "formato": "FEED",
+     "views": 9,
+     "reach": 1,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "titulo": "O cliente decide em 5 segundos se confia em você",
+     "publicado": "2026-12-01T08:01-03:00",
+     "teste": false
+    },
+    "04-ter-19h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DgbANoLAtqI/",
+     "formato": "REELS",
+     "views": 4,
+     "reach": 2,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5409,
+     "titulo": "3 perguntas que todo cliente faz antes de comprar",
+     "publicado": "2026-12-01T19:01-03:00",
+     "teste": false
+    },
+    "05-qua-08h-carrossel": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/p/DgcZgtAjIAv/",
+     "formato": "FEED",
+     "views": 6,
+     "reach": 2,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "titulo": "Passo a passo: coloque sua empresa no Google Maps",
+     "publicado": "2026-12-02T08:01-03:00",
+     "teste": false
+    },
+    "06-qua-19h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DgdlHgYzZ9g/",
+     "formato": "REELS",
+     "views": 40,
+     "reach": 27,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 7267,
+     "titulo": "Esse cliente desistiu em 8 minutos",
+     "publicado": "2026-12-02T19:02-03:00",
+     "teste": false
+    },
+    "08-qui-19h-reels": {
+     "curtidas": 0,
+     "comentarios": 0,
+     "link": "https://www.instagram.com/reel/DggJ19-hi5v/",
+     "formato": "REELS",
+     "views": 15,
+     "reach": 11,
+     "shares": 0,
+     "saved": 0,
+     "total_interactions": 0,
+     "ig_reels_avg_watch_time": 5686,
+     "titulo": "Restaurante ou delivery: 3 erros que levam o cliente ao concorrente",
+     "publicado": "2026-12-03T19:01-03:00",
+     "teste": false
+    }
+   }
   }
  ]
 }
