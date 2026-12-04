@@ -1,6 +1,6 @@
 # Métricas @vorven.digital
 
-Atualizado em 2026-12-03 20:30 · **4 seguidores**
+Atualizado em 2026-12-03 23:30 · **4 seguidores**
 
 Seguidores por dia: 01/12: 3 · 02/12: 4 · 03/12: 4
 
@@ -12,4 +12,4 @@ Seguidores por dia: 01/12: 3 · 02/12: 4 · 03/12: 4
 | [3 perguntas que todo cliente faz antes de comprar](https://www.instagram.com/reel/DgbANoLAtqI/) | Reels | 4 | 2 | 0 | 0 | 0 | 0 | 5.4 s |
 | [Passo a passo: coloque sua empresa no Google Maps](https://www.instagram.com/p/DgcZgtAjIAv/) | Carrossel | 6 | 2 | 0 | 0 | 0 | 0 | – |
 | [Esse cliente desistiu em 8 minutos](https://www.instagram.com/reel/DgdlHgYzZ9g/) | Reels | 40 | 27 | 0 | 0 | 0 | 0 | 7.3 s |
-| [Restaurante ou delivery: 3 erros que levam o cliente ao concorrente](https://www.instagram.com/reel/DggJ19-hi5v/) | Reels | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 s |
+| [Restaurante ou delivery: 3 erros que levam o cliente ao concorrente](https://www.instagram.com/reel/DggJ19-hi5v/) | Reels | 6 | 3 | 0 | 0 | 0 | 0 | 14.0 s |
