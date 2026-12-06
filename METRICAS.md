@@ -1,6 +1,6 @@
 # Métricas @vorven.digital
 
-Atualizado em 2026-12-06 08:30 · **4 seguidores**
+Atualizado em 2026-12-06 11:30 · **4 seguidores**
 
 Seguidores por dia: 01/12: 3 · 02/12: 4 · 03/12: 4 · 04/12: 4 · 05/12: 4 · 06/12: 4
 
@@ -16,3 +16,4 @@ Seguidores por dia: 01/12: 3 · 02/12: 4 · 03/12: 4 · 04/12: 4 · 05/12: 4 · 
 | [Teste: o digital da sua empresa está pronto?](https://www.instagram.com/p/DghjGxkibg5/) | Carrossel | 0 | 0 | 0 | 0 | 0 | 0 | – |
 | [Salão de beleza: por que a cliente agendou na concorrente](https://www.instagram.com/reel/DgiumK7xazr/) | Reels | 5 | 4 | 0 | 0 | 0 | 0 | 6.9 s |
 | [Quanto custa não aparecer no Google?](https://www.instagram.com/reel/DglMnbkzbiM/) | Reels | 1 | 1 | 0 | 0 | 0 | 0 | 1.0 s |
+| [A mesma padaria, dois perfis](https://www.instagram.com/p/DgnBRziFpSe/) | Carrossel | 0 | 0 | 0 | 0 | 0 | 0 | – |
